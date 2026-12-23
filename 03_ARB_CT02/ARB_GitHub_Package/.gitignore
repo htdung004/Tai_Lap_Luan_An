@@ -1,0 +1,25 @@
+# Data and local artifacts
+data/raw/
+data/private/
+*.parquet
+*.feather
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large model artifacts
+*.pt
+*.pth
+*.h5
+*.keras
