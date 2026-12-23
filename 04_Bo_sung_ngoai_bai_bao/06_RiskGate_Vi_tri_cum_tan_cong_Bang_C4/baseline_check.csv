@@ -1,0 +1,3 @@
+policy,observed,reference,abs_error,within_tolerance
+BudgetBank,0.9047875413227515,0.904788,4.58677248516004e-07,True
+Fixed-TopB,0.5497690765177888,0.549752,1.707651778881658e-05,True

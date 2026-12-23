@@ -1,0 +1,38 @@
+{
+  "experiment": "RG-EXP01 v1.0",
+  "input_path": "./data_root/NCKH/Dự án hiện tại/RiskGate/Riskgate-IDS(Ready for submit)/NF/cross_dataset/NF-UNSW-NB15-v3_to_NF-CICIDS2018-v3/results/target_scores_cross_tiny_gate_no_port_UNSW_to_CICIDS2018_1m.csv.gz",
+  "input_sha256": "6f2fdda361a86e2fd2b5b0ff6745ddeb326048c22952c7a37c782accbde4e7fd",
+  "order_status": "SAVED_ORDER_ONLY: notebook indicates time-sort before export; CSV lacks timestamps/row IDs",
+  "seeds": [
+    11,
+    22,
+    33,
+    42,
+    55,
+    66,
+    77,
+    88,
+    99,
+    123
+  ],
+  "rho": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "batch_size": 10000,
+  "calib_frac": 0.001,
+  "lambda_local": 2.5,
+  "burst_batches": 3,
+  "burst_rule": "max attack count among contiguous full evaluation batches; earliest tie; offline stress construction only",
+  "scenario_rule": "move intact burst batches; preserve all other batch order; partial tail pinned",
+  "threshold_rule": "quantile on calibration scores only",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "reference_tolerance": 0.0001,
+  "prior_results": null
+}
