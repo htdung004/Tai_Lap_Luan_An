@@ -1,0 +1,31 @@
+seed,method,transfer_strategy,input_used,target_labels,selected_count,captured_attacks,selected_benign,Precision,Recall,F1-score,FPR,FNR
+11,Calibration-only source score,Score calibration,Source Gate probability,0.1%,299700,35697,264003,0.11910910910910912,0.10796693574973762,0.11326466020125997,0.3949946960595238,0.8920330642502624
+11,Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,299700,299700,0,1.0,0.906454061803411,0.9509319736201254,0.0,0.09354593819658892
+11,CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,299700,0,299700,0.0,0.0,0.0,0.44840365605329974,1.0
+22,Calibration-only source score,Score calibration,Source Gate probability,0.1%,299700,35738,263962,0.11924591257924591,0.10809094181091193,0.11339475099511526,0.3949333528833537,0.891909058189088
+22,Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,299700,299700,0,1.0,0.906454061803411,0.9509319736201254,0.0,0.09354593819658892
+22,CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,299700,0,299700,0.0,0.0,0.0,0.44840365605329974,1.0
+33,Calibration-only source score,Score calibration,Source Gate probability,0.1%,299700,35712,263988,0.11915915915915916,0.10801230382089895,0.11331225439413387,0.39497225343409575,0.891987696179101
+33,Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,299700,299700,0,1.0,0.906454061803411,0.9509319736201254,0.0,0.09354593819658892
+33,CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,299700,0,299700,0.0,0.0,0.0,0.44840365605329974,1.0
+42,Calibration-only source score,Score calibration,Source Gate probability,0.1%,299700,35704,263996,0.11913246579913246,0.10798810751627957,0.11328687082460112,0.39498422283432405,0.8920118924837204
+42,Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,299700,299700,0,1.0,0.906454061803411,0.9509319736201254,0.0,0.09354593819658892
+42,CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,299700,0,299700,0.0,0.0,0.0,0.44840365605329974,1.0
+55,Calibration-only source score,Score calibration,Source Gate probability,0.1%,299700,35732,263968,0.11922589255922589,0.1080727945824474,0.11337571331796568,0.39494232993352496,0.8919272054175525
+55,Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,299700,299700,0,1.0,0.906454061803411,0.9509319736201254,0.0,0.09354593819658892
+55,CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,299700,0,299700,0.0,0.0,0.0,0.44840365605329974,1.0
+66,Calibration-only source score,Score calibration,Source Gate probability,0.1%,299700,35712,263988,0.11915915915915916,0.10801230382089895,0.11331225439413387,0.39497225343409575,0.891987696179101
+66,Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,299700,299700,0,1.0,0.906454061803411,0.9509319736201254,0.0,0.09354593819658892
+66,CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,299700,0,299700,0.0,0.0,0.0,0.44840365605329974,1.0
+77,Calibration-only source score,Score calibration,Source Gate probability,0.1%,299700,35711,263989,0.11915582248915582,0.10800927928282153,0.11330908144794227,0.3949737496091243,0.8919907207171784
+77,Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,299700,299700,0,1.0,0.906454061803411,0.9509319736201254,0.0,0.09354593819658892
+77,CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,299700,0,299700,0.0,0.0,0.0,0.44840365605329974,1.0
+88,Calibration-only source score,Score calibration,Source Gate probability,0.1%,299700,35713,263987,0.1191624958291625,0.10801532835897637,0.11331542734032544,0.3949707572590672,0.8919846716410236
+88,Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,299700,299700,0,1.0,0.906454061803411,0.9509319736201254,0.0,0.09354593819658892
+88,CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,299700,0,299700,0.0,0.0,0.0,0.44840365605329974,1.0
+99,Calibration-only source score,Score calibration,Source Gate probability,0.1%,299700,35733,263967,0.11922922922922922,0.10807581912052482,0.11337888626415729,0.3949408337584964,0.8919241808794752
+99,Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,299700,299700,0,1.0,0.906454061803411,0.9509319736201254,0.0,0.09354593819658892
+99,CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,299700,0,299700,0.0,0.0,0.0,0.44840365605329974,1.0
+123,Calibration-only source score,Score calibration,Source Gate probability,0.1%,299700,35712,263988,0.11915915915915916,0.10801230382089895,0.11331225439413387,0.39497225343409575,0.891987696179101
+123,Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,299700,299700,0,1.0,0.906454061803411,0.9509319736201254,0.0,0.09354593819658892
+123,CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,299700,0,299700,0.0,0.0,0.0,0.44840365605329974,1.0

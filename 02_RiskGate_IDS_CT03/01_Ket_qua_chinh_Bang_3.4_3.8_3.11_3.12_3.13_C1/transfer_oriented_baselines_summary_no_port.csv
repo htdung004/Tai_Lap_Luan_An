@@ -1,0 +1,6 @@
+,,,,Precision,Precision,Recall,Recall,F1-score,F1-score,FPR,FPR,selected_count,selected_count,captured_attacks,captured_attacks,selected_benign,selected_benign
+,,,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+method,transfer_strategy,input_used,target_labels,,,,,,,,,,,,,,
+CORAL-aligned XGBoost,Feature alignment,Aligned source NetFlow features,0.1%,0.0,0.0,0.0,0.0,0.0,0.0,0.44840365605329974,0.0,299700.0,0.0,0.0,0.0,299700.0,0.0
+Calibration-only source score,Score calibration,Source Gate probability,0.1%,0.11917384050717383,4.468868514326583e-05,0.10802561178843961,4.0508240164772224e-05,0.11332621535737686,4.2495899561776453e-05,0.39496567026397017,2.0038569802458062e-05,299700.0,0.0,35716.4,13.393198937437184,263983.6,13.393198937439026
+Source+target adapted XGBoost,Classifier adaptation,Source + target NetFlow features,0.1%,1.0,0.0,0.906454061803411,0.0,0.9509319736201254,0.0,0.0,0.0,299700.0,0.0,299700.0,0.0,0.0,0.0

@@ -1,0 +1,13 @@
+Method,Target,Risk mode,Stage-2 budget,Actual Stage-2 ratio,Selected flows,Captured attacks,Selected benign,Precision,Recall,F1-score,FPR,FNR,Processing time (s),Throughput (flows/s),Table role,Variant,Threshold protocol
+Spark Fixed per-batch Top-B,NF-ToN-IoT-v3,feature-assisted,10%,0.1,99900,70097,29803,0.701672,0.281019,0.401312,0.039761,0.718981,1.144003,873249.835346,ToN-IoT stress-test,,
+Spark Fixed per-batch Top-B,NF-ToN-IoT-v3,feature-assisted,20%,0.2,199800,125331,74469,0.627282,0.502452,0.55797,0.09935,0.497548,0.666866,1498053.041644,ToN-IoT stress-test,,
+Spark Fixed per-batch Top-B,NF-ToN-IoT-v3,feature-assisted,30%,0.3,299700,167409,132291,0.558589,0.671142,0.609714,0.176491,0.328858,0.739759,1350440.325667,ToN-IoT stress-test,,
+Spark Optimized BudgetBank RiskGate,NF-ToN-IoT-v3,feature-assisted,10%,0.0,7,7,0,1.0,2.8e-05,5.6e-05,0.0,0.999972,0.604032,1653884.914825,ToN-IoT stress-test,,
+Spark Optimized BudgetBank RiskGate,NF-ToN-IoT-v3,feature-assisted,20%,0.1665,166293,132374,33919,0.796029,0.530687,0.636824,0.045252,0.469313,0.669399,1492382.438593,ToN-IoT stress-test,,
+Spark Optimized BudgetBank RiskGate,NF-ToN-IoT-v3,feature-assisted,30%,0.2824,282086,181039,101047,0.641787,0.725785,0.681206,0.134808,0.274215,0.768521,1299898.801512,ToN-IoT stress-test,,
+,NF-ToN-IoT-v3,feature-assisted,10%,0.1,99900,69924,29976,0.69994,0.280325,0.400322,0.039991,0.719675,0.775549,1288119.109597,Conservative threshold ablation,Fixed per-batch Top-B,not_applicable
+,NF-ToN-IoT-v3,feature-assisted,20%,0.2,199800,124786,75014,0.624555,0.500267,0.555544,0.100077,0.499733,0.590017,1693171.033269,Conservative threshold ablation,Fixed per-batch Top-B,not_applicable
+,NF-ToN-IoT-v3,feature-assisted,30%,0.3,299700,166572,133128,0.555796,0.667787,0.606666,0.177608,0.332213,0.642864,1553984.62315,Conservative threshold ablation,Fixed per-batch Top-B,not_applicable
+,NF-ToN-IoT-v3,feature-assisted,10%,0.1,99900,72274,27626,0.723463,0.289746,0.413776,0.036856,0.710254,0.938574,1064380.92564,Conservative threshold ablation,BudgetBank calibration-only threshold,calibration_only_70_30
+,NF-ToN-IoT-v3,feature-assisted,20%,0.1457,145537,123597,21940,0.849248,0.4955,0.625846,0.02927,0.5045,0.905427,1103346.833307,Conservative threshold ablation,BudgetBank calibration-only threshold,calibration_only_70_30
+,NF-ToN-IoT-v3,feature-assisted,30%,0.1457,145537,123597,21940,0.849248,0.4955,0.625846,0.02927,0.5045,0.546922,1826584.30211,Conservative threshold ablation,BudgetBank calibration-only threshold,calibration_only_70_30

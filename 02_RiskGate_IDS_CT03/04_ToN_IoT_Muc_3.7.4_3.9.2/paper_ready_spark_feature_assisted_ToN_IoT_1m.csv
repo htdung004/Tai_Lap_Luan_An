@@ -1,0 +1,7 @@
+Method,Target,Risk mode,Stage-2 budget,Actual Stage-2 ratio,Selected flows,Captured attacks,Selected benign,Precision,Recall,F1-score,FPR,FNR,Processing time (s),Throughput (flows/s)
+Spark Fixed per-batch Top-B,NF-ToN-IoT-v3,feature-assisted,10%,0.1000,99900,70097,29803,0.701672,0.281019,0.401312,0.039761,0.718981,1.144003,873249.835346
+Spark Fixed per-batch Top-B,NF-ToN-IoT-v3,feature-assisted,20%,0.2000,199800,125331,74469,0.627282,0.502452,0.557970,0.099350,0.497548,0.666866,1498053.041644
+Spark Fixed per-batch Top-B,NF-ToN-IoT-v3,feature-assisted,30%,0.3000,299700,167409,132291,0.558589,0.671142,0.609714,0.176491,0.328858,0.739759,1350440.325667
+Spark Optimized BudgetBank RiskGate,NF-ToN-IoT-v3,feature-assisted,10%,0.0000,7,7,0,1.000000,0.000028,0.000056,0.000000,0.999972,0.604032,1653884.914825
+Spark Optimized BudgetBank RiskGate,NF-ToN-IoT-v3,feature-assisted,20%,0.1665,166293,132374,33919,0.796029,0.530687,0.636824,0.045252,0.469313,0.669399,1492382.438593
+Spark Optimized BudgetBank RiskGate,NF-ToN-IoT-v3,feature-assisted,30%,0.2824,282086,181039,101047,0.641787,0.725785,0.681206,0.134808,0.274215,0.768521,1299898.801512

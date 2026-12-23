@@ -1,0 +1,4 @@
+run_id,run_name,benchmark_seed,budget_order,warmup_batches_per_budget,measurement_batches_per_budget,elapsed_seconds,raw_file
+1,run_01,101,"[0.2, 0.1, 0.3]",5,100,47.20865099299999,./data_root/NCKH/Dự án hiện tại/RiskGate/Riskgate-IDS(Ready for submit)/RiskGate_IDS/PB34_Runtime/results_repeated_3x100/run_01/PB34_runtime_raw.csv
+2,run_02,202,"[0.1, 0.3, 0.2]",5,100,46.81306899399999,./data_root/NCKH/Dự án hiện tại/RiskGate/Riskgate-IDS(Ready for submit)/RiskGate_IDS/PB34_Runtime/results_repeated_3x100/run_02/PB34_runtime_raw.csv
+3,run_03,303,"[0.1, 0.3, 0.2]",5,100,46.72549985699999,./data_root/NCKH/Dự án hiện tại/RiskGate/Riskgate-IDS(Ready for submit)/RiskGate_IDS/PB34_Runtime/results_repeated_3x100/run_03/PB34_runtime_raw.csv

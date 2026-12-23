@@ -1,0 +1,45 @@
+{
+  "run_id": "20260719_070721",
+  "run_dir": "./data_root/NCKH/Dự án hiện tại/ARB(Accepted)/Symposium 2026/Pipeline/Outputs/ARB_CANONICAL/20260719_070721",
+  "dataset": "UNSW-NB15 official training/testing sets",
+  "split_seed": 42,
+  "run_seeds": [
+    11,
+    22,
+    33,
+    42,
+    55
+  ],
+  "scenario": "dynamic",
+  "batch_sizes": [
+    256,
+    1024,
+    4096,
+    512,
+    2048,
+    8192
+  ],
+  "validation_only_tuning": true,
+  "test_used_for_tuning": false,
+  "use_latency_cap": false,
+  "tau_max_ms": null,
+  "score_cost_ms_per_flow_assumption": 0.02,
+  "latency_semantics": "Estimated component cost, not end-to-end wall-clock latency",
+  "required_files": [
+    "environment.json",
+    "requirements.txt",
+    "idx_train.npy",
+    "idx_val.npy",
+    "test_permutation.npy",
+    "encoders.json",
+    "feature_names.json",
+    "imputer.joblib",
+    "scaler.joblib",
+    "per_seed_summary.csv",
+    "aggregate_mean_sd.csv",
+    "all_seed_batch_logs.csv",
+    "all_seed_validation_tuning.csv",
+    "selected_params_by_seed.csv",
+    "canonical_recall_cost_tradeoff.png"
+  ]
+}

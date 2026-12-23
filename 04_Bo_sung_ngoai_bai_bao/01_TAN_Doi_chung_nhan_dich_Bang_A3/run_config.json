@@ -1,0 +1,48 @@
+{
+  "thi_nghiem": "FT và TO ở ba mức nhãn đích, XGBoost, Legacy8",
+  "seed": 42,
+  "levels": {
+    "5%": 0.05,
+    "1%": 0.01,
+    "0,1%": 0.001
+  },
+  "gate_level": "5%",
+  "lay_mau": "U 5% theo lệnh gốc; U 1% nằm trong U 5%; U 0,1% nằm trong U 1%",
+  "arms": {
+    "TO300": 300,
+    "TO50": 50,
+    "TO350": 350
+  },
+  "main_arm": "TO300",
+  "margin": 0.003,
+  "gate_tol": 0.0002,
+  "source_trees": 300,
+  "ft_trees": 50,
+  "xgb_params": {
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "objective": "binary:logistic",
+    "n_jobs": -1,
+    "tree_method": "hist",
+    "eval_metric": "logloss"
+  },
+  "features": [
+    "src_port",
+    "dst_port",
+    "in_bytes",
+    "out_bytes",
+    "in_pkts",
+    "out_pkts",
+    "tcp_flags",
+    "flow_duration"
+  ],
+  "xgboost": "3.1.2",
+  "sklearn": "1.6.1",
+  "numpy": "2.4.6",
+  "cpu": 8,
+  "data_dir": "./data_root/NCKH/Dự án hiện tại/Congtrinh_Luanan/TAN-IDS/TAN/PipeLine/tan_ids_artifacts_20260129",
+  "notebook_goc": "TAN_IDS_XGBoost_5Seed_Only_Repro312.ipynb",
+  "luot_tham_chieu": "20251221_091036"
+}
